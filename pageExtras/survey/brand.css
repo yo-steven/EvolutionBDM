@@ -1,0 +1,545 @@
+main {
+  width: 100%;
+  height: max-content;
+  background: linear-gradient(to bottom, #d1d1d1, #EDF2F7);
+}
+
+main .progressBar {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 30px;
+  border-radius: 10px;
+  background-color: #1A70B9;
+  z-index: 998;
+}
+
+.progressBar .progressStatus {
+  position: absolute;
+  left: 0;
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  color: #dedede;
+  background-color: #60a5e1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  z-index: 999;
+}
+.progressBar .progressStatus span {
+  margin-right: 8px;
+}
+
+
+/* ----SURVEY PAGES---- */
+/*  */
+.surveyPages {
+  position: relative;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 50px;
+  min-height: calc(100vh - 75px);
+  padding: 125px 0;
+  padding-top: 75px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #085496;
+  border-left: 10px solid #1A70B9;
+  border-right: 10px solid #1A70B9;
+
+}
+.surveyPages .prevBtn, .surveyPages .nextBtn {
+  position: absolute;
+  bottom: 60px;
+  font-size: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #60a5e1;
+  z-index: 998;
+  cursor: pointer;
+}
+.surveyPages .prevBtn {
+  left: 5%;
+}
+.surveyPages .nextBtn {
+  right: 5%;
+}
+/*  */
+/* Page 1 */
+.page1Survey {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Montserrat', serif;
+  overflow: hidden;
+}
+.page1Survey .contentSurvey {
+  width: 45%;
+  height: 100%;
+  margin-left: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.page1Survey .contentSurvey .emailInput {
+  width: calc(100% - 100px);
+  height: 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.page1Survey .contentSurvey .emailInput input {
+  width: 100%;
+  height: 100%;
+  margin-bottom: 20px;
+}
+
+
+.page1Survey .contentSurvey .surveyTitle {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: center;
+}
+.page1Survey .contentSurvey .surveyTitle .title {
+  text-indent: 30px;
+  font-size: clamp(15px, 3vw, 20px);
+}
+.page1Survey .contentSurvey .surveyTitle .symbol {
+  position: relative;
+  min-width: 100px;
+  cursor: pointer;
+}
+.page1Survey .contentSurvey .surveyTitle .symbol i {
+  font-size: 40px;
+}
+.page1Survey .contentSurvey .surveyTitle .symbol p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  font-style: italic;
+  white-space: nowrap;
+
+  transition: 1s all cubic-bezier(0.19, 1, 0.22, 1);
+}
+.page1Survey .contentSurvey .surveyTitle .symbol:hover > p {
+  top: 40px;
+  opacity: 0.8;
+}
+.page1Survey .contentSurvey .surveyTitle .symbol .extraInfo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: 1s all cubic-bezier(0.19, 1, 0.22, 1);
+}
+.page1Survey .contentSurvey .surveyTitle .symbol .extraInfo section {
+  width: 50%;
+  height: max-content;
+  background-color: #60a5e1;
+  border-radius: 30px;
+  padding: 40px;
+
+  animation: extraInfoAnimation 1s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+@keyframes extraInfoAnimation {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+.page1Survey .aspectsSurvey {
+  position: relative;
+  width: 50%;
+  margin-top: 45px;
+  border-right: 1px solid rgba(0 0 0 / .1);
+  background-color: #0c61ac;
+  padding: 30px;
+  transition: transform .6s ease, opacity 0.6s ease;
+}
+.page1Survey .aspectsSurvey:hover {
+  opacity: 0.75;
+  transform: scale(1.05);
+}
+.page1Survey h2 {
+  font-size: 24px;
+  font-weight: 900;
+  text-align: center;
+  text-transform: uppercase;
+  z-index: 998;
+}
+.page1Survey h4 {
+  text-indent: 30px;
+  font-size: clamp(10px, 2vw, 14px);
+  font-weight: 400;
+  font-style: italic;
+}
+.page1Survey .aspectsSurveyHr {
+  position: relative;
+  background-color: #cfcfcf;
+  height: 4px;
+  width: 100%;
+  margin: 40px 0;
+}
+.page1Survey .aspectsSurveyHr::before {
+  position: absolute;
+  content: '';
+  background-color: #8c8c8c;
+  height: 90%;
+  width: 25%;
+
+  animation: loopedSurveyHR 3s infinite;
+}
+@keyframes loopedSurveyHR {
+  0%, 100% {
+    left: 0;
+  }
+  50% {
+    left: 75%;
+  }
+}
+.page1Survey .aspectsSurvey ul {
+  list-style-position: inside;
+  padding-left: 20px;
+}
+.page1Survey .aspectsSurvey ul li {
+  color: var(--text-2);
+  margin-bottom: 20px;
+  text-indent: -23px;
+}
+
+
+
+/* Page 2 */
+.page2Survey {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Montserrat', serif;
+}
+.page2Survey .contentSurvey {
+  width: 45%;
+  height: 100%;
+  margin-left: 5%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.page2Survey .contentSurvey h2 {
+  position: relative;
+  width: max-content;
+  max-width: 100%;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: "Montserrat", serif;
+  font-weight: 600;
+  line-height: 1em;
+  margin-bottom: 35px;
+}
+.page2Survey .contentSurvey input {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+
+
+/* Page 3, Page 4, Page 5, Page 6, Page 7, Page 8 */
+/* scoreSurveys = all these pages */
+.scoreSurveys {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Montserrat', serif;
+}
+.scoreSurveys h2 {
+  position: relative;
+  width: max-content;
+  max-width: 100%;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: "Montserrat", serif;
+  font-weight: 600;
+  line-height: 1em;
+  margin-bottom: 35px;
+}
+
+.scoreSurveys .contentSurvey {
+  position: relative;
+  width: 100%;
+  height: max-content;
+  display: flex;
+  flex-direction: row;
+}
+
+.scoreSurveys .surveyForm {
+  position: relative;
+  width: 45%;
+  height: 100%;
+  margin-left: 5%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.scoreSurveys .surveyForm .question {
+  font-size: 16px;
+  font-weight: 800;
+}
+.scoreSurveys .surveyForm span {
+  font-size: 10px;
+  font-weight: 400;
+  color: #dedede;
+  margin-left: auto;
+  margin-right: 30px;
+  margin-bottom: 20px;
+}
+.scoreSurveys .surveyForm .scoreInputs {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 35px;
+}
+.scoreSurveys .surveyForm .scoreInputs label {
+  border-left: 2px solid #1a70b9;
+  padding: 0 10px;
+  text-align: center;
+}
+.scoreSurveys .surveyForm .scoreInputs label input {
+  background-color: #043e71;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.scoreSurveys .surveyForm .scoreInputs label input:checked {
+  background: radial-gradient(circle, #fff 0%, var(--color-accent) 60%);
+  -webkit-animation: puls 0.7s forwards;
+  animation: inputPulse 0.7s forwards;
+}
+.scoreSurveys .surveyForm .scoreInputs label input:before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  transition: all 0.1s cubic-bezier(0.165, 0.84, 0.44, 1);
+  background-color: #fff;
+  transform: scale(0);
+}
+.scoreSurveys .surveyForm .scoreInputs label input:checked::before {
+  transform: scale(1);
+}
+@keyframes inputPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(255, 255, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+
+
+.scoreSurveys .surveyInfo {
+  position: relative;
+  width: 42.5%;
+  padding-left: 2.5%;
+  margin-right: 5%;
+  border-left: 2px solid #1a70b9;
+  display: flex;
+  flex-direction: row;
+}
+.scoreSurveys .surveyInfo p {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+.scoreSurveys .surveyInfo p img {
+  position: relative;
+  width: 100%;
+  height: auto;
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 100%);
+}
+.scoreSurveys .surveyInfo .symbol {
+  position: relative;
+  min-width: 100px;
+  height: max-content;
+  cursor: pointer;
+}
+.scoreSurveys .surveyInfo .symbol i {
+  font-size: 40px;
+}
+.scoreSurveys .surveyInfo .symbol p {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  font-style: italic;
+  text-align: center;
+  white-space: nowrap;
+
+  transition: 1s all cubic-bezier(0.19, 1, 0.22, 1);
+}
+.scoreSurveys .surveyInfo .symbol:hover > p {
+  top: 40px;
+  opacity: 0.8;
+}
+.scoreSurveys .surveyInfo .symbol .extraInfo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.2);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: 1s all cubic-bezier(0.19, 1, 0.22, 1);
+}
+.scoreSurveys .surveyInfo .symbol .extraInfo section {
+  width: 50%;
+  height: max-content;
+  background-color: #60a5e1;
+  border-radius: 30px;
+  padding: 40px;
+
+  animation: extraInfoAnimation 1s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+
+
+
+/* Page 9 */
+.page9Survey {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: 'Montserrat', serif;
+}
+.page9Survey h2 {
+  font-size: clamp(24px, 4vw, 35px);
+}
+.page9Survey h2 img {
+  height: 60px;
+  filter: invert(1);
+  margin-bottom: -20px;
+}
+.page9Survey .contentSurvey {
+  width: 100%;
+  display: flex;
+}
+
+.page9Survey .surveyResponse, .page9Survey .surveyFurther {
+  position: relative;
+  width: 45%;
+  margin: 0 2.5%;
+}
+
+.page9Survey .surveyFurther {
+  margin-top: 30px;
+}
+.page9Survey .surveyFurther img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #f57c20;
+}
+.page9Survey .surveyFurther a {
+  color: #dbdbdb;
+  transition: 1s all cubic-bezier(0.19, 1, 0.22, 1);
+}
+.page9Survey .surveyFurther a:hover {
+  color: #fff;
+}
+
+
+
+/* Responsive Design for Mobile Screens (768px and below) */
+@media screen and (max-width: 768px) {
+  .surveyPage {
+    flex-direction: column;
+  }
+  .aspectsSurvey, .contentSurvey {
+    width: 85% !important;
+  }
+  .scoreSurveys .contentSurvey {
+    flex-direction: column;
+  }
+  .scoreSurveys .surveyForm, .scoreSurveys .surveyInfo {
+    width: 85%;
+    margin: 0 auto;
+  }
+  .scoreSurveys .surveyInfo {
+    flex-direction: column;
+  }
+  .symbol .extraInfo section {
+    width: 80% !important;
+  }
+  .symbol {
+    min-width: auto !important;
+  }
+  .page9Survey .surveyResponse, .page9Survey .surveyFurther {
+    width: 85% !important;
+  }
+}
+
+/* Responsive Design for Very Small Mobile Screens (480px and below) */
+@media screen and (max-width: 480px) {
+  .symbol .extraInfo section {
+    width: 100% !important;
+  }
+  .symbol {
+    min-width: auto !important;
+  }
+}

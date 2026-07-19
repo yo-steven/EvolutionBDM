@@ -1,0 +1,731 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: "Montserrat", serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container utility class for layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Hero Section Styles */
+.hero-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 175px 2rem;
+    overflow: hidden;
+    background-color: var(--color-tertiary);
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('/img/potential.webp') center/cover no-repeat;
+  z-index: 1;
+}
+
+/* Decorative Elements */
+.hero-decorator {
+  position: absolute;
+  z-index: 3;
+}
+
+.hero-decorator-line {
+  left: 0;
+  bottom: 10%;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--color-primary), transparent);
+  opacity: 0.9;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 4;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  color: white;
+}
+
+.hero-power-icon {
+  font-size: 2.5rem;
+  color: var(--color-accent);
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.hero-title {
+    font-size: 72px;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    font-family: 'Montserrat', sans-serif;
+}
+.hero-content h3 {
+  color: rgba(255 255 255 / 0.5);
+  font-size: 24px;
+}
+@media screen and (max-width: 768px) {
+  .hero-title {
+      font-size: 2.5rem;
+  }
+}
+
+
+.hero-cta-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  background: var(--color-accent);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(245, 124, 32, 0.8);
+}
+
+.hero-cta-button i {
+  margin-left: 0.5rem;
+}
+
+@media screen and (max-width: 768px) {
+  .hero-title {
+      font-size: 2.5rem;
+  }
+
+  .hero-decorator-dots {
+      display: none;
+  }
+}
+
+
+/* Scroll Button */
+.scroll-button-wrapper {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scroll-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  text-decoration: none;
+  cursor: pointer;
+  animation: pulsate 1.5s infinite;
+}
+
+.scroll-arrow {
+  font-size: 24px;
+  color: #fff;
+  animation: arrowMove 1.5s infinite;
+}
+
+/* Animation for the scroll button */
+@keyframes pulsate {
+  0% {
+      transform: scale(1);
+      opacity: 1;
+  }
+  50% {
+      transform: scale(1.1);
+      opacity: 0.7;
+  }
+  100% {
+      transform: scale(1);
+      opacity: 1;
+  }
+}
+
+/* Animation for scroll arrow movement */
+@keyframes arrowMove {
+  0% {
+      transform: translateY(0);
+      opacity: 1;
+  }
+  50% {
+      transform: translateY(10px);
+      opacity: 0.7;
+  }
+  100% {
+      transform: translateY(0);
+      opacity: 1;
+  }
+}
+
+/* Audit Overview Section */
+.audit-overview {
+  background: linear-gradient(135deg, #EDF2F7 0%, #FFFFFF 100%); /* Softer gradient background */
+  padding: 80px 20px;
+}
+
+/* Layout of the audit overview content */
+.audit-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch; /* Ensure both columns (text and image) stretch equally */
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+/* Audit text column */
+.audit-text {
+  flex: 1;
+  padding-right: 40px; /* Space between text and image */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertically center the text */
+}
+
+/* Audit title and description styles */
+.audit-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1B2A47;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.audit-description {
+  font-size: 18px;
+  color: #525F7F;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+.bold-paragraph {
+  font-size: 18px;
+  color: #1B2A47;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.underline {
+  text-decoration: underline;
+  color: #1B2A47;
+  transition: color 0.3s ease;
+}
+
+.underline:hover {
+  color: #F57C20;
+}
+
+/* Audit image column, ensuring image fits and has subtle shadow */
+.audit-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.audit-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Maintain image aspect ratio */
+  border-radius: 2px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 100%);
+}
+
+/* Large call-to-action button in the audit section */
+.cta-button-large {
+  padding: 16px 32px;
+  background-color: #FF6C00;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.cta-button-large:hover {
+  background-color: #1A73E8;
+  transform: translateY(-5px); /* Adds subtle animation on hover */
+}
+
+/* Employer Branding Overview Section */
+.employer-branding-overview {
+  background-color: #1d1d1d; /* Dark background for contrast */
+  color: white;
+  padding: 80px 20px;
+}
+
+/* Layout of employer branding content */
+.employer-branding-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.branding-left {
+  flex: 1.2; /* Image occupies slightly more space */
+}
+
+.branding-left img {
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3); /* Adds depth with a shadow */
+    mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 100%);
+}
+
+/* Branding text on the right */
+.branding-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 40px;
+}
+
+.branding-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.branding-description {
+  font-size: 18px;
+  color: #B0BEC5; /* Light grey text for readability */
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+/* Employer Branding2 Section */
+.employer-branding2-section {
+  background-color: #1d1d1d;
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: max-content;
+}
+
+/* Layout adjustments for the section */
+.branding2-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  min-height: inherit; /* Inherit height from section */
+}
+
+.branding2-card {
+  flex: 1;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-right: 20px;
+  box-sizing: border-box;
+}
+
+.branding2-card h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.branding2-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #B0BEC5;
+}
+
+/* Styling for highlighted links */
+.highlight-link {
+  color: #B0BEC5;
+}
+
+/* Video on the right side */
+.branding2-img {
+  flex: 1;
+  position: relative;
+    mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 100%);
+  overflow: hidden;
+}
+
+.branding-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* Fading effect for the video overlay */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(5, 21, 27, 0) 0%, #1d1d1d 100%);
+  pointer-events: none;
+}
+
+.branding-video {
+  transition: opacity 1s ease-in-out;
+}
+
+/* Employer Branding Services Section */
+.employer-branding-services {
+  background: linear-gradient(135deg, #EDF2F7 0%, #FFFFFF 100%);
+  padding: 80px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.services-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.services-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1B2A47;
+  margin-bottom: 20px;
+}
+
+/* Services section descriptions */
+.services-description,
+.services-conclusion {
+  font-size: 18px;
+  color: #525F7F;
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+
+/* Accordion component for services */
+.accordion {
+  margin-top: 30px;
+}
+
+.accordion-item {
+  background-color: #FFFFFF;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.accordion-item.active .accordion-button {
+  background-color: #F7FAFC;
+}
+
+.accordion-item:hover {
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.accordion-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  outline: none;
+  font-weight: 500;
+  font-size: 18px;
+  color: #1B2A47;
+  text-align: left;
+}
+
+.accordion-title {
+  flex-grow: 1;
+  font-weight: 700;
+}
+
+.accordion-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1d1d1d;
+  font-size: 24px;
+  transition: transform 0.3s ease;
+}
+
+.accordion-item .accordion-icon::before {
+  content: '+';
+}
+
+.accordion-item.active .accordion-icon::before {
+  content: '-';
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #FFFFFF;
+  transition: max-height 0.4s ease;
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 500px;
+}
+
+.accordion-content p {
+  padding: 15px 20px;
+  color: #525F7F;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+
+
+
+/* Transition effect for AOS animations */
+[data-aos="fade-up"] {
+  opacity: 0;
+  transform: translateY(100px);
+  transition: all 1s ease;
+}
+
+[data-aos="fade-up"].aos-animate {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Responsive Design for Tablets and Smaller Screens */
+@media screen and (max-width: 1024px) {
+  /* Navbar adjustments */
+  .navbar-container {
+      padding: 0 20px;
+  }
+
+  .nav-links {
+      display: none; /* Hide navbar links by default */
+  }
+
+  .menu-toggle {
+      display: block; /* Add hamburger menu for smaller screens */
+      cursor: pointer;
+  }
+
+  .cta-button {
+      font-size: 14px;
+      padding: 8px 16px;
+  }
+
+  /* Hero section font size adjustment */
+  .hero-heading {
+      font-size: 48px;
+  }
+
+  /* Stack columns in the audit section */
+  .audit-content {
+      flex-direction: column;
+  }
+
+  .audit-image {
+      margin-top: 30px;
+  }
+
+  /* Stack columns in employer branding section */
+  .employer-branding-content {
+      flex-direction: column;
+  }
+
+  .branding-left,
+  .branding-right {
+      width: 100%;
+  }
+
+  .branding-right {
+      padding-left: 0;
+  }
+
+  /* Stack columns in employer branding2 section */
+  .branding2-container {
+      flex-direction: column;
+  }
+
+  .branding2-card {
+      text-align: center;
+      padding: 20px;
+  }
+
+  .branding2-img {
+      width: 100%;
+      height: 50vh;
+  }
+
+}
+
+/* Responsive Design for Mobile Screens (768px and below) */
+@media screen and (max-width: 768px) {
+
+  /* Hero section heading font size */
+  .hero-heading {
+      font-size: 36px;
+  }
+
+  /* Adjust scroll button position */
+  .scroll-button-wrapper {
+      bottom: 10px;
+  }
+
+  /* Audit section adjustments */
+  .audit-overview {
+      padding: 40px 20px;
+  }
+
+  .audit-title {
+      font-size: 28px;
+  }
+
+  .audit-description {
+      font-size: 16px;
+  }
+
+  .cta-button-large {
+      width: 100%;
+  }
+
+  /* Employer branding section adjustments */
+  .employer-branding-content {
+      text-align: center;
+      flex-direction: column;
+  }
+
+  .branding-left img {
+      width: 100%;
+      height: auto;
+  }
+
+  .branding-right {
+      padding-left: 0;
+      margin-top: 20px;
+  }
+
+  /* Branding2 section adjustments */
+  .branding2-container {
+      flex-direction: column;
+      text-align: center;
+  }
+
+  .branding2-card {
+      margin-bottom: 30px;
+  }
+
+  .branding2-img {
+      width: 100%;
+      height: 50vh;
+  }
+}
+
+/* Responsive Design for Very Small Mobile Screens (480px and below) */
+@media screen and (max-width: 480px) {
+
+  /* Hero heading font size */
+  .hero-heading {
+      font-size: 32px;
+      line-height: 1.1;
+  }
+
+  /* Scroll button size */
+  .scroll-button {
+      width: 40px;
+      height: 40px;
+  }
+
+  .scroll-arrow {
+      font-size: 20px;
+  }
+
+  /* Audit section title and description sizes */
+  .audit-title {
+      font-size: 24px;
+  }
+
+  .audit-description {
+      font-size: 14px;
+  }
+
+  /* Employer branding title and description sizes */
+  .branding-title {
+      font-size: 24px;
+  }
+
+  .branding-description {
+      font-size: 14px;
+  }
+}
+
+/* Additional styles for ultra-large screens (1600px and above) */
+@media screen and (min-width: 1600px) {
+  .navbar-container {
+      padding: 0 60px;
+  }
+
+  .cta-button-large {
+      font-size: 18px;
+  }
+
+  .audit-overview {
+      padding: 120px 40px;
+  }
+
+  .audit-title {
+      font-size: 42px;
+  }
+
+  .audit-description {
+      font-size: 20px;
+  }
+}

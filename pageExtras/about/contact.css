@@ -1,0 +1,199 @@
+.intro {
+  position: relative;
+  background: url("../img/potential.webp");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 150px 0;
+  padding-left: 20%;
+}
+.intro::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  width: 100%;
+  height: 6px;
+  background-color: #a9f2fb;
+
+  animation: moveBottomBorder 2s ease-in-out infinite;
+}
+@keyframes moveBottomBorder {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+.intro h3 {
+  text-align: left;
+  color: rgba(255 255 255 / 0.5);
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+.intro h1 {
+  position: relative;
+  height: max-content;
+  text-align: left;
+  color: #fff;
+  font-size: 72px;
+  font-weight: 900;
+}
+
+
+/* HOME CONTAINER */
+.contactDetails {
+  position: relative;
+  width: 100%;
+  max-width: 1040px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.introInfo {
+  margin-top: 30px;
+  width: 50%;
+  height: max-content;
+}
+.introHeading {
+  font-size: clamp(24px, 2.5vw, 32px);
+  margin-left: 30px;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  color: #808080;
+  box-shadow: -5px 0px 2px 1px #a6a6a6;
+}
+.introDesc {
+  text-indent: 30px;
+  color: #80868c;
+}
+
+
+.contactFormWrapper {
+  width: 40%;
+  height: max-content;
+  padding: 30px;
+  padding-top: 50px;
+  border-radius: 40px;
+  background-color: #ffffff;
+  box-shadow: 2px 2px 40px 0px #e0e0e0;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+  height: max-content;
+  
+}
+
+.form-group {
+  position: relative;
+  width: 45%;
+}
+.form-group input {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 20px;
+  padding-left: 7px;
+  border: 1px solid #e8e8e8;
+
+  transition: 0.75s all;
+}
+.form-group input:focus {
+  border: 1px solid #808080;
+}
+.contactForm textarea {
+  width: 100%;
+  border: 1px solid #e8e8e8;
+  min-height: 125px;
+  max-height: 400px;
+  margin-bottom: 20px;
+  padding-left: 7px;
+  padding-top: 7px;
+  
+  transition: 0.75s all;
+}
+.contactForm textarea:focus {
+  border: 1px solid #808080;
+}
+
+.contactForm button {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 10px 20px;
+  color: #fff;
+  background-color: var(--color-accent);
+}
+.contactForm button:hover {
+  background-color: #0d4b82;
+}
+
+
+.contactFormWrapper .maps {
+  width: 100%;
+  height: max-content;
+  margin-top: 30px;
+  border-top: 1px solid #8f8f8f;
+}
+.contactFormWrapper .maps h2 {
+  text-align: right;
+  margin: 20px;
+}
+.contactFormWrapper .maps iframe {
+  width: 100%;
+  height: 300px;
+}
+
+
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  .intro {
+    padding-left: 0;
+    font-size: 40px;
+  }
+  .intro :is(h1, h3) {
+    width: 90%;
+    margin: 0 auto;
+    font-size: 24px;
+  }
+  .intro h1 {
+    font-size: 40px;
+  }
+
+
+
+  /* Contact Details */
+  .contactDetails {
+    flex-direction: column;
+    margin: 10px auto;
+  }
+  .contactDetails .introInfo {
+    width: 100%;
+    margin: 0;
+    padding: 0 5%;
+  }
+  .contactDetails .introDesc {
+    width: 100%;
+    padding: 0 5%;
+  }
+
+
+
+  /* Contact Form */
+  .contactFormWrapper {
+    width: 90%;
+    margin: 25px auto;
+  }
+}

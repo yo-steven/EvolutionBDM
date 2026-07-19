@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Html Header -->
+    <%- include('../0 - crossfileHTML/htmlHeader') %>
+
+    <!-- Animate on Scroll (AOS) CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper.js Stylesheet for sliders -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" type="text/css" href="/crossFile.css">
+    <link rel="stylesheet" type="text/css" href="/survey/employeeIntro.css">
+
+    <title>Evolution Full-Spectrum Branding: Take Your Brand Assessment - Elevate Your Brand</title>
+    <meta name="description" content="Attract, retain, and inspire top talent with our data-driven employer branding services. Boost business growth. Get in touch with us!" />
+    <link rel="canonical" href="https://evolutionbdm.com/employee" />
+    <meta property="og:title" content="Evolution Full-Spectrum Branding: Take Your Brand Assessment - Elevate Your Brand" />
+    <meta property="og:description" content="Attract, retain, and inspire top talent with our data-driven employer branding services. Boost business growth. Get in touch with us!" />
+    <meta property="og:url" content="https://evolutionbdm.com/employee" />
+    <meta property="og:site_name" content="Evolution: Full-Spectrum Branding" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <%- include('../0 - crossfileHTML/header') %>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-wrapper">
+            <!-- Hero Image Background -->
+            <img class="hero-img" src="../img/potential.webp" alt="Evolution BDM's background hero image">
+            </img>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="container hero-content">
+            <h1 class="hero-heading">Employer Branding Survey <i class="fa-solid fa-magnet"></i><br>Coming Soon!</h1>
+        </div>
+
+        <!-- Scroll Button -->
+        <div class="scroll-button-wrapper">
+            <a href="#onlineBooking" class="scroll-button">
+                <div class="scroll-arrow">&#8595;</div>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Online Booking Section -->
+    <section class="onlineBooking" id="onlineBooking">
+      <div class="onlineBookingContent">
+        <h1 class="phaseInElements downSide">Unlock your Brand's Potential with our Comprehensive Brand Audit
+    <i class="fa-solid fa-arrow-trend-up"></i></h1>
+        <p class="phaseInElements typewriter" typeWriterSpeed="10" typeWriterText="Discover the full story of your brand with a comprehensive audit by Evolution."></p>
+        <p class="phaseInElements typewriter" typeWriterSpeed="10" typeWriterText="Project services can be provided remotely or on-site (depending on location)."></p>
+        <p class="phaseInElements leftSide"><strong><i class="fa-solid fa-clock"></i> Project Time Frame: 4 - 8 weeks</strong></p>
+        <p class="phaseInElements rightSide"><strong><i class="fa-solid fa-hand-holding-dollar"></i> Project Fee: Contact us for a Quote</strong></p>
+        <p class="phaseInElements">Ready to see your brand through a new lens? Contact us today to begin the journey.</p>
+        <a href="/about/contact" class="bookBtn phaseInElements"><strong>BOOK NOW</strong></a>
+      </div>
+    </section>
+
+
+    <!-- Footer -->
+    <%- include('../0 - crossfileHTML/footer') %>
+
+</body>
+        <!-- JS Libraries -->
+        <script src="/reveal.js"></script>
+        <script src="/crossFile.js"></script>
+        <script>
+            document.querySelector('.scroll-button').addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector('#onlineBooking').scrollIntoView({
+                    behavior: 'smooth' // Smooth scrolling effect
+                });
+            });
+        </script>
+
+</html>

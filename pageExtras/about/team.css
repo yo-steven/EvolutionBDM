@@ -1,0 +1,334 @@
+/* I hate the default link colour rahhhhhhh */
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+a:hover {
+  color: #cfcff7;
+  transition: 1s all ease-in-out;
+}
+/* Main */
+main {
+  background: url("../img/potential.webp");
+  background-attachment: fixed;
+  font-family: 'Montserrat', serif;
+}
+
+/* Landing Section */
+.landing {
+  position: relative;
+  background: url("../img/potential.webp");
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 150px 0;
+}
+.landing::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  width: 100%;
+  height: 6px;
+  background-color: #a9f2fb;
+
+  animation: moveBottomBorder 2s ease-in-out infinite;
+}
+@keyframes moveBottomBorder {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+.landing h1 {
+  color: #fff;
+  font-size: 72px;
+}
+/* Description */
+.description {
+  background: var(--color-section-bg);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.description .descContent {
+  width: 65%;
+}
+.description .descContent :is(h1, p) {
+  color: var(--color-text);
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+.description .descContent h1 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 900;
+}
+/* Summary */
+.summary {
+  background: var(--color-secondary);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.summary .sumContent {
+  width: 65%;
+}
+.summary .sumContent .sumItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+.summary .sumContent .sumItem > i {
+  background: var(--color-accent);
+  color: var(--color-text);
+  min-width: 100px;
+  min-height: 100px;
+  border: 2px solid var(--color-text);
+  border-radius: 100px;
+  padding: 24px;
+  font-size: 50px;
+  text-align: center;
+  transition: .3s all ease
+}
+.summary .sumContent .sumItem > i:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.summary .sumContent .sumItem .text :is(h1, p) {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.summary .sumContent .sumItem .text h1 {
+  font-size: 28px;
+  font-weight: 900;
+}
+/* CEO Section */
+.ceo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 75px 0;
+}
+.ceo .ceoContent {
+  width: 65%;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.ceo .ceoContent .ceoIntro {
+  color: #fff;
+}
+.ceo .ceoContent .ceoIntro img {
+  width: 440px;
+}
+.ceo .ceoContent .ceoIntro p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.ceo .ceoContent .ceoIntro h3 {
+  font-size: 32px;
+}
+.ceo .ceoContent .ceoIntro .socials {
+  widht: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 24px;
+}
+.ceo .ceoContent .ceoIntro .socials a {
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  padding: 10px 0;
+  text-align: center;
+  transition: .3s all ease;
+}
+.ceo .ceoContent .ceoIntro .socials a:hover {
+  color: #fff;
+  transform: scale(1.25);
+}
+.ceo .ceoInfo {
+  width: 65%;
+  margin-top: 20px;
+}
+.ceo .ceoInfo {
+  color: #dedede;
+}
+.ceo .ceoInfo img {
+  width: 440px;
+}
+.ceo .ceoInfo p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.ceo .ceoInfo h3 {
+  font-size: 32px;
+}
+/* Executives */
+.executives {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+.executives .execContent {
+  width: 65%;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.executives .execContent .execProfile {
+  color: #fff;
+  text-align: center;
+}
+.executives .execContent .execProfile img {
+  width: 350px;
+}
+.executives .execContent .execProfile p {
+  text-align: left;
+}
+.executives .execContent .execProfile :is(h3, p) {
+  font-size: 20px;
+  margin: 20px 0;
+}
+.executives .execContent .execProfile .socials {
+  widht: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 24px;
+}
+.executives .execContent .execProfile .socials a {
+  width: 48px;
+  height: 48px;
+  border-radius: 24px;
+  padding: 10px 0;
+  text-align: center;
+  transition: .3s all ease;
+}
+.executives .execContent .execProfile .socials a:hover {
+  color: #fff;
+  transform: scale(1.25);
+}
+/* Company History */
+.history {
+  background: var(--color-secondary);
+  color: #fff;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.history .historyContent {
+  width: 65%;
+}
+.history .historyContent :is(h1, p) {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+.history .historyContent span {
+  color: #f57c20;
+  font-weight: 900;
+}
+.history .historyContent h1 {
+  color: var(--color-text);
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 50px;
+}
+
+
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  /* Landing */
+  .landing h1 {
+    font-size: 40px;
+  }
+
+
+
+  /* Description */
+  .description .descContent {
+    width: 90%;
+    padding: 25px 0;
+  }
+
+
+
+  /* Summary */
+  .summary {
+    padding: 25px 0;
+  }
+  .summary .sumContent {
+    width: 90%;
+  }
+  .summary .sumContent .sumItem {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .summary .sumContent .sumItem .text h1 {
+    text-align: center;
+  }
+  .summary .sumContent .sumItem .text :is(h1, p) {
+    text-align: center;
+  }
+
+
+  /* CEO */
+  .ceo .ceoContent {
+    width: 90%;
+    flex-direction: column-reverse;
+  }
+  .ceo .ceoContent img {
+    width: 100%;
+  }
+  .ceo .ceoContent .ceoIntro h3 {
+    font-size: 28px;
+  }
+  .ceo .ceoContent .ceoIntro {
+    width: 100%;
+  }
+  .ceo .ceoInfo {
+    width: 90%;
+  }
+
+
+
+  /* Executives */
+  .executives {
+    padding: 25px 0;
+  }
+  .executives .execContent {
+    width: 90%;
+    flex-direction: column;
+  }
+  .executives .execContent .execProfile {
+    width: 100%;
+  }
+  .executives .execContent .execProfile img {
+    width: 100%;
+  }
+
+
+
+  /* History */
+  .history .historyContent {
+    width: 90%;
+  }
+}

@@ -1,0 +1,236 @@
+/* I hate the default link colour rahhhhhhh */
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+a:hover {
+  color: #336;
+}
+/* Body Image because yea */
+main {
+  background: url("fullImgs/eye.webp");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+
+  font-family: "Montserrat", serif;
+}
+/* Landing Images and Words */
+.landing {
+  position: relative;
+  background: url("../img/potential.webp");
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 150px 0;
+}
+.landing::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  width: 100%;
+  height: 6px;
+  background-color: #a9f2fb;
+
+  animation: moveBottomBorder 2s ease-in-out infinite;
+}
+@keyframes moveBottomBorder {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.landing .title {
+  width: 60%;
+}
+.landing h3 {
+  color: rgba(255 255 255 / 0.5);
+  font-size: 24px;
+}
+.landing h1 {
+  font-size: 72px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+}
+/* Intro */
+.intro {
+  background: #fff;
+  color: var(--color-text);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.intro .introContent {
+  width: 65%;
+}
+.intro .introContent :is(h1, p) {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 20px;
+}
+.intro .introContent h1 {
+  font-size: 40px;
+}
+/* Description */
+.description {
+  background: var(--color-secondary);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.description .descContent {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.description .descContent img {
+  width: 620px;
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 100%);
+}
+.description .descContent :is(h1, p) {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.description .descContent .descText h1 {
+  font-size: 40px;
+}
+
+/* Strategy */
+.strategy {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding: 100px 0;
+}
+.strategy .stratContent {
+  position: relative;
+  width: 50%;
+  padding: 20px;
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  margin-left: 10%;
+}
+.strategy .stratContent :is(h1, p) {
+  width: max-content;
+  color: var(--color-text);
+  width: 100%;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.strategy .stratContent h1 {
+  width: max-content;
+  font-size: 40px;
+}
+
+/* Design */
+.design {
+  background: var(--color-section-bg);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.design .designContent {
+  width: 65%;
+}
+.design .designContent :is(h1, h3, p) {
+  color: var(--color-text);
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.design .designContent h1 {
+  font-size: 40px;
+  text-align: center;
+}
+.design .designContent ul, .design .designContent ol {
+  color: var(--color-text);
+  font-size: 20px;
+  margin-left: 32px;
+}
+.strategy .stratContent ul li, .design .designContent ol li {
+  margin-bottom: 25px;
+}
+
+
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  /* Landing */
+  .landing .title {
+    width: 90%;
+  }
+  .landing .title h1 {
+    font-size: 48px;
+  }
+
+
+
+  /* Intro */
+  .intro .introContent {
+    width: 90%;
+  }
+  .intro .introContent h1 {
+    font-size: 32px;
+  }
+
+
+
+  /* Description */
+  .description {
+    padding: 0;
+    padding-bottom: 50px;
+  }
+  .description .descContent {
+    flex-direction: column;
+  }
+  .description .descContent img {
+    width: 100vw;
+    height: 100vw;
+  }
+
+
+
+  /* Strategy */
+  .strategy {
+    justify-content: center;
+  }
+  .strategy .stratContent {
+    width: 90%;
+    margin: 0;
+  }
+  .strategy .stratContent h1.downSide {
+    font-size: 32px;
+    text-wrap: wrap;
+  }
+
+
+
+  /* Design */
+  .design .designContent {
+    width: 90%;
+  }
+
+
+
+  /* Booking */
+  .onlineBooking {
+    padding: 2.5% 0;
+  }
+  .onlineBooking .onlineBookingContent {
+    width: 90%;
+  }
+}

@@ -1,0 +1,296 @@
+/* I hate the default link colour rahhhhhhh */
+a {
+  color: inherit;
+  text-decoration: underline;
+}
+a:hover {
+  color: #336;
+}
+/* Body Image because yea */
+main {
+  background: url("/img/hexPotential.webp");
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center calc(100% + 100px);
+
+  font-family: "Montserrat", serif;
+}
+/* Landing Images and Words */
+.landing {
+  position: relative;
+  background: url("../img/potential.webp");
+  background-size: cover;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 150px 0;
+}
+.landing::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0%;
+  width: 100%;
+  height: 6px;
+  background-color: #a9f2fb;
+
+  animation: moveBottomBorder 2s ease-in-out infinite;
+}
+@keyframes moveBottomBorder {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.landing .title {
+  width: 60%;
+}
+.landing h3 {
+  color: rgba(255 255 255 / 0.5);
+  font-size: 24px;
+}
+.landing h1 {
+  font-size: 72px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.1;
+  font-family: 'Montserrat', sans-serif;
+}
+/* Intro */
+.intro {
+  background: #fff;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 75px 0;
+}
+.intro .introContent {
+  color: rgba(128 128 128);
+  width: 40%;
+  z-index: 2;
+}
+.intro .introContent .introTitle {
+  position: relative;
+  width: 100%;
+  height: max-content;
+  margin-bottom: 40px;
+}
+.intro .introContent h1 {
+  position: relative;
+  color: rgb(33, 33, 33);
+  font-size: 40px;
+  font-weight: 700;
+  text-align: center;
+
+  z-index: 1;
+}
+.introContentBG {
+  position: absolute;
+  top: -10%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.4;
+  transform: scaleY(1.7) rotate(-5deg);
+  background: url('/auditBranding/img/planningBG.png');
+  background-size: cover;
+  background-position: center;
+  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 10%, rgba(0, 0, 0, 0) 100%);
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 10%, rgba(0, 0, 0, 0) 100%);
+}
+
+.intro .introContent p {
+  padding: 24px;
+  font-size: 20px;
+  text-align: left;
+}
+.intro .introImageWrapper {
+  position: relative;
+  width: 60%;
+}
+.intro .introImage {
+  position: relative;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  mask-image: radial-gradient(circle, rgba(0,0,0,1) 45%, rgba(0,0,0,0) 100%);
+}
+/* Description */
+.description {
+  background: #222;
+  color: #fff;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 0;
+}
+.description .descContent {
+  width: max(60%, 1280px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+}
+.description img {
+  width: 620px;
+  mask-image: radial-gradient(circle, rgba(0,0,0,1) 25%, rgba(0,0,0,0) 100%);
+}
+.description .descContent .descText {
+  font-size: 20px;
+}
+.description .descContent .descText h1 {
+  font-size: 40px;
+}
+.description .descContent .descText * {
+  margin-bottom: 20px;
+}
+/* Reasoning */
+.reasoning {
+  background: rgba(29 29 29 / .25);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.reasoning .reasoningText {
+  color: #fff;
+  width: 70%;
+}
+.reasoning .reasoningText * {
+  width: 50%;
+  margin-bottom: 40px;
+}
+.reasoning .reasoningText h1 {
+  font-size: 48px;
+}
+.reasoning .reasoningText p {
+  font-size: 20px;
+}
+/* Solutions */
+.solution {
+  background: #f8f8f8;
+  color: #80868c;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 75px 0;
+}
+.solution .solutionContent {
+  width: 60%;
+}
+.solution .solutionContent h1 {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 2;
+}
+.solution .solutionContent :is(p, h3) {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+/* Management List */
+.managementLists {
+  color: #6b6b6b;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+.managementLists .list {
+  width: 50%;
+}
+.managementLists .list li {
+  margin-left: 40px;
+  margin-bottom: 10px;
+  padding-left: 10px;
+  font-size: 20px;
+}
+.managementLists .list li::marker {
+  content: "✔️";
+  font-size: 1.2em;
+}
+
+
+
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 32px;
+  }
+  /* Landing */
+  .landing .title {
+    width: 90%;
+  }
+  .landing .title h1 {
+    font-size: 48px;
+  }
+
+
+
+  /* Intro */
+  .intro {
+    flex-direction: column;
+    padding: 50px 0 0 0;
+  }
+  .intro .introContent {
+    width: 90%;
+  }
+  .intro .introContent h1 {
+    font-size: 32px;
+  }
+  .intro .introImageWrapper {
+    width: 100%;
+  }
+
+
+
+  /* Description */
+  .description {
+    padding: 0;
+    padding-bottom: 25px;
+  }
+  .description .descContent {
+    width: 90%;
+    flex-direction: column;
+  }
+  .description .descContent img {
+    width: 90vw;
+    height: 90vw;
+  }
+
+
+
+  /* Reasoning */
+  .reasoning .reasoningText {
+    width: 90%;
+  }
+  .reasoning .reasoningText * {
+    width: 100%;
+  }
+  .reasoning .reasoningText h1 {
+    font-size: 40px;
+  }
+
+
+
+  /* Solution */
+  .solution .solutionContent {
+    width: 90%;
+  }
+  .solution .solutionContent .managementLists {
+    flex-direction: column;
+  }
+  .solution .solutionContent .managementLists .list {
+    width: 100%;
+  }
+}
